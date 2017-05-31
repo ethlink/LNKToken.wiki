@@ -1,9 +1,3 @@
-# Link Project Token
-
-
-***
-
-
 ### Token Contract Information  
 
 * Symbol: LNK  
@@ -14,7 +8,7 @@
 
 ***
 
-Link Project Information
+### Link Project Information
 
 * Website: https://ethereum.link/  
 * Forum: https://ethereum.link/invite.php  

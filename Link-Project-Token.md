@@ -16,4 +16,4 @@
 
 * Website: https://ethereum.link/  
 * Forum: https://ethereum.link/invite.php  
-* Explorer: https://etherscan.io/token/0x8cfaf62d0203ae2cc52cbafa3e1a4bdef8bf1a60  
+* Github: https://github.com/ethlink/

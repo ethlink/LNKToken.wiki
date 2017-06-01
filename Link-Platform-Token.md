@@ -25,7 +25,7 @@
 ### How To Watch The Token In MyEtherWallet.com    
 
 
-Once logged in MyEtherWallet select the **Add custom token** tab below balances, Then input this information:  
+Once logged in MyEtherWallet select **Add custom token** tab below balances, Then input this information:  
 
 ![](https://ethereum.link/ICO/images/how.png)  
 

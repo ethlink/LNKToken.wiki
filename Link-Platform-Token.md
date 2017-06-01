@@ -17,3 +17,24 @@
 * Website: https://ethereum.link/  
 * Forum: https://ethereum.link/invite.php  
 * Github: https://github.com/ethlink/
+
+
+***
+
+
+### How To Watch The Token In MyEtherWallet.com    
+
+
+Once logged in MyEtherWallet select the **Add custom token** tab below balances, Then input this information:  
+
+![](https://ethereum.link/ICO/images/how.png)  
+
+
+* Address: 0x8cfaf62d0203ae2cc52cbafa3e1a4bdef8bf1a60  
+* Token Symbol: LNK  
+* Decimals: 18  
+
+
+Click **Save**  
+
+Now you can send or receive your Tokens once distribution starts.

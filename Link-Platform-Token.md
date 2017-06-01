@@ -37,4 +37,4 @@ Once logged in MyEtherWallet select the **Add custom token** tab below balances,
 
 Click **Save**  
 
-Now you can send or receive your Tokens once distribution starts.
+Now you can send or receive your Tokens if distribution started.

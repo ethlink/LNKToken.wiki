@@ -12,7 +12,7 @@
 
 ***
 
-### How To Watch The Token In Ethereum Wallet / Mist  
+### How to watch the Token in Ethereum Wallet / Mist  
 
 
 In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN** to open the Add token window, then input this data as the next images show:  
@@ -31,7 +31,7 @@ Click OK  and Now you can watch the Token.
 
 
 
-### How To Watch The Token In MyEtherWallet.com    
+### How to watch the Token in MyEtherWallet.com    
 
 In MyEtherWallet.com select **Add custom token** tab below balances, Then input this information:  
 

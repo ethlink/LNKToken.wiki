@@ -1,1 +1,1 @@
-Welcome to the LNKToken wiki!
+Welcome to the Link Platform wiki!

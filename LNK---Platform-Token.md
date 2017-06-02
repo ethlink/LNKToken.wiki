@@ -44,5 +44,3 @@ In MyEtherWallet.com select **Add custom token** tab below balances, Then input 
 
 
 Click **Save**  
-
-Now you can send or receive your Tokens if distribution started.

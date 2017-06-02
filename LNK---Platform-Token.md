@@ -21,6 +21,24 @@
 
 ***
 
+### How To Watch The Token In Ethereum Wallet / Mist  
+
+
+In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN** to open the Add token window, then input this data as the next images show:  
+
+
+![](https://ethereum.link/ICO/images/tokenLNK03.png) 
+
+![](https://ethereum.link/ICO/images/tokenLNK02.png)  
+
+
+In TOKEN CONTRACT ADDRESS, enter 0x8cfaf62d0203ae2cc52cbafa3e1a4bdef8bf1a60. Additional fields are automatically filled in.
+
+Click OK  and Now you can watch the Token.
+
+***
+
+
 
 ### How To Watch The Token In MyEtherWallet.com    
 

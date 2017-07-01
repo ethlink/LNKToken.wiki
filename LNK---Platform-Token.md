@@ -6,7 +6,7 @@
 
 * Symbol: Link  
 * Name: Link Platform Token 
-* Address: [0xE2E6D4BE086c6938B53B22144855eef674281639](https://etherscan.io/token/0x8cfaf62d0203ae2cc52cbafa3e1a4bdef8bf1a60)
+* Address: [0xE2E6D4BE086c6938B53B22144855eef674281639](https://etherscan.io/token/0xE2E6D4BE086c6938B53B22144855eef674281639)
 * Decimal places: 18  
 
 ***

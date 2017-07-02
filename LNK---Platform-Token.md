@@ -19,7 +19,7 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN*
 
 ![](https://ethereum.link/ICO/images/tokenLNK03.png) 
 
-![](https://ethereum.link/ICO/images/tokenLNK02.png)  
+![](https://ethereum.link/images/misttoken.png)  
 
 
 In **TOKEN CONTRACT ADDRESS**, enter 0xE2E6D4BE086c6938B53B22144855eef674281639 . Additional fields are automatically filled in.
@@ -34,7 +34,7 @@ Click OK  and Now you can watch the Token.
 
 In MyEtherWallet.com select **Add custom token** tab below balances, Then input this information:  
 
-![](https://ethereum.link/ICO/images/how.png)  
+![](https://ethereum.link/images/mewtoken.png)  
 
 
 * Address: 0xE2E6D4BE086c6938B53B22144855eef674281639  

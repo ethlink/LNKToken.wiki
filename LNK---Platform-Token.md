@@ -17,9 +17,9 @@
 In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN** to open the Add token window, then input this data as the next images show:  
 
 
-![](https://ethereum.link/ICO/images/tokenLNK03.png) 
+* ![](https://ethereum.link/images/tokens.png) 
 
-![](https://ethereum.link/images/misttoken.png)  
+* ![](https://ethereum.link/images/misttoken.png)  
 
 
 In **TOKEN CONTRACT ADDRESS**, enter 0xE2E6D4BE086c6938B53B22144855eef674281639 . Additional fields are automatically filled in.

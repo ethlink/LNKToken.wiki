@@ -32,7 +32,7 @@ Click OK  and Now you can watch the Token.
 
 ### How to watch the Token in MyEtherWallet.com    
 
-In MyEtherWallet.com select **Add custom token** tab below balances, Then input this information:  
+Login to your MyEtherWallet.com then select **Add custom token** tab below balances and input this information:  
 
 ![](https://ethereum.link/images/mewtoken.png)  
 

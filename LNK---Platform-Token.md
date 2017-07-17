@@ -4,7 +4,7 @@
 
 ### Token Contract Information  
 
-* Symbol: Link  
+* Symbol: LNK  
 * Name: Link Platform Token 
 * Address: [0xE2E6D4BE086c6938B53B22144855eef674281639](https://etherscan.io/token/0xE2E6D4BE086c6938B53B22144855eef674281639)
 * Decimal places: 18  

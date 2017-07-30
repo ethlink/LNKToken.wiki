@@ -11,7 +11,7 @@
 
 ***
 
-### How to watch the Token in Ethereum Wallet / Mist  
+### How to watch the Token in Mist Wallet
 
 
 In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN** to open the Add token window, then input this data as the next images show:  

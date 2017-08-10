@@ -12,7 +12,7 @@
 
 ***
 
-### How to watch the Token in Mist Wallet
+### How to watch the Token in Mist Wallet - Ethereum Core Wallet
 
 
 In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN** to open the Add token window, then input this data as the next images show:  
@@ -38,9 +38,9 @@ Login to your MyEtherWallet.com then select **Add custom token** tab below balan
 ![](https://ethereum.link/images/mewtoken.png)  
 
 
-* Address: 0xE2E6D4BE086c6938B53B22144855eef674281639  
-* Token Symbol: Link  
-* Decimals: 18  
+* Address: **0xE2E6D4BE086c6938B53B22144855eef674281639**  
+* Token Symbol: **Link**  
+* Decimals: **18**  
 
 
 Click **Save**  

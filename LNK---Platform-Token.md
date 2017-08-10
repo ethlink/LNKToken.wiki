@@ -25,7 +25,7 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN*
 
 In **TOKEN CONTRACT ADDRESS**, enter 0xE2E6D4BE086c6938B53B22144855eef674281639 . Additional fields are automatically filled in.
 
-Click OK  and Now you can watch the Token.
+Click **OK**  and Now you can watch the Token.
 
 ***
 
